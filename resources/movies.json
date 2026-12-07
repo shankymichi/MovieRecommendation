@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Interstellar",
+    "description": "A group of astronauts travel through a wormhole searching for a new home for humanity.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg"
+  },
+  {
+    "title": "Gravity",
+    "description": "An astronaut stranded in space struggles to survive and return safely to Earth.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/f/f6/Gravity_Poster.jpg"
+  },
+  {
+    "title": "The Martian",
+    "description": "An astronaut stranded on Mars uses science and ingenuity to survive until rescue.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/c/cd/The_Martian_film_poster.jpg"
+  },
+  {
+    "title": "Titanic",
+    "description": "Two passengers from different social classes fall in love aboard a doomed ocean liner.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/1/18/Titanic_%281997_film%29_poster.png/250px-Titanic_%281997_film%29_poster.png"
+  },
+  {
+    "title": "John Wick",
+    "description": "A retired assassin returns to the criminal underworld seeking revenge after a personal loss.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/9/98/John_Wick_TeaserPoster.jpg/250px-John_Wick_TeaserPoster.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "description": "A masked vigilante battles a criminal mastermind who spreads chaos throughout Gotham City.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1c/The_Dark_Knight_%282008_film%29.jpg/250px-The_Dark_Knight_%282008_film%29.jpg"
+  },
+  {
+    "title": "Shutter Island",
+    "description": "A detective investigates the disappearance of a patient from an isolated psychiatric hospital and begins questioning reality.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/7/76/Shutterislandposter.jpg"
+  },
+  {
+    "title": "Finding Nemo",
+    "description": "A cautious father crosses the ocean searching for his missing son.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/2/29/Finding_Nemo.jpg/250px-Finding_Nemo.jpg"
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "description": "A struggling father faces poverty and homelessness while trying to build a better future for himself and his young son.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/8/81/Poster-pursuithappyness.jpg/250px-Poster-pursuithappyness.jpg"
+  },
+  {
+    "title": "Toy Story",
+    "description": "A group of toys come alive and struggle with friendship, jealousy, identity and being replaced.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/13/Toy_Story.jpg"
+  },
+  {
+    "title": "Inception",
+    "description": "A skilled thief enters people's dreams to steal secrets and is given a mission to plant an idea inside a target's mind.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg"
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "description": "A wrongly convicted banker forms a lasting friendship and searches for hope while serving a long prison sentence.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/8/81/ShawshankRedemptionMoviePoster.jpg"
+  },
+  {
+    "title": "Forrest Gump",
+    "description": "A kind-hearted man experiences decades of American history while remaining devoted to the woman he has loved since childhood.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/6/67/Forrest_Gump_poster.jpg"
+  },
+  {
+    "title": "The Matrix",
+    "description": "A hacker discovers that reality is a simulated world and joins a rebellion against the machines controlling humanity.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/db/The_Matrix.png/250px-The_Matrix.png"
+  },
+  {
+    "title": "Gladiator",
+    "description": "A betrayed Roman general becomes a gladiator and fights his way toward revenge against the emperor who destroyed his family.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Gladiator_%282000_film_poster%29.png/250px-Gladiator_%282000_film_poster%29.png"
+  },
+  {
+    "title": "Avengers: Endgame",
+    "description": "The surviving heroes reunite for a final mission to reverse a devastating loss and restore the people who disappeared.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg"
+  },
+  {
+    "title": "Jurassic Park",
+    "description": "Scientists and visitors become trapped in a dinosaur theme park after its security systems fail.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/e/e7/Jurassic_Park_poster.jpg"
+  },
+  {
+    "title": "The Godfather",
+    "description": "The reluctant son of a powerful crime family is drawn into the family's violent world and gradually takes control.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg"
+  },
+  {
+    "title": "Fight Club",
+    "description": "A disillusioned office worker and a charismatic stranger create an underground fight club that grows into something dangerous.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/f/fc/Fight_Club_poster.jpg/250px-Fight_Club_poster.jpg"
+  },
+  {
+    "title": "La La Land",
+    "description": "An aspiring actress and a jazz musician fall in love while pursuing ambitious creative careers in Los Angeles.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/a/ab/La_La_Land_%28film%29.png/250px-La_La_Land_%28film%29.png"
+  },
+  {
+    "title": "3 Idiots",
+    "description": "Three engineering students navigate academic pressure, friendship and expectations while questioning a rigid education system.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/3_idiots_poster.jpg/250px-3_idiots_poster.jpg"
+  },
+  {
+    "title": "Dangal",
+    "description": "A former wrestler trains his daughters to become competitive wrestlers while challenging social expectations in rural India.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/9/99/Dangal_Poster.jpg/250px-Dangal_Poster.jpg"
+  },
+  {
+    "title": "Zindagi Na Milegi Dobara",
+    "description": "Three friends take a road trip across Spain that forces them to confront fear, relationships and how they want to live.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/1/17/Zindagi_Na_Milegi_Dobara.jpg/250px-Zindagi_Na_Milegi_Dobara.jpg"
+  },
+  {
+    "title": "Taare Zameen Par",
+    "description": "A misunderstood child struggling with dyslexia finds confidence after a compassionate teacher recognizes his creativity.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Taare_Zameen_Par_Like_Stars_on_Earth_poster.png/250px-Taare_Zameen_Par_Like_Stars_on_Earth_poster.png"
+  },
+  {
+    "title": "Lagaan",
+    "description": "Villagers under colonial rule challenge British officers to a cricket match in hopes of escaping a crushing agricultural tax.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b6/Lagaan.jpg/250px-Lagaan.jpg"
+  },
+  {
+    "title": "Dilwale Dulhania Le Jayenge",
+    "description": "Two young Indians living abroad fall in love, but family tradition and an arranged marriage stand between them.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Dilwale_Dulhania_Le_Jayenge_poster.jpg/250px-Dilwale_Dulhania_Le_Jayenge_poster.jpg"
+  },
+  {
+    "title": "Gully Boy",
+    "description": "A young man from a poor Mumbai neighborhood uses hip-hop and street rap to pursue a life beyond poverty and social limitations.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/0/07/Gully_Boy_poster.jpg/250px-Gully_Boy_poster.jpg"
+  },
+  {
+    "title": "Queen",
+    "description": "After being abandoned before her wedding, a sheltered young woman travels alone on her planned honeymoon and discovers independence.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/4/45/QueenMoviePoster7thMarch.jpg/250px-QueenMoviePoster7thMarch.jpg"
+  },
+  {
+    "title": "Bajrangi Bhaijaan",
+    "description": "A kind-hearted Indian man crosses borders and overcomes political obstacles to reunite a lost mute Pakistani girl with her family.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/d/dd/Bajrangi_Bhaijaan_Poster.jpg/250px-Bajrangi_Bhaijaan_Poster.jpg"
+  },
+  {
+    "title": "Andhadhun",
+    "description": "A pianist pretending to be blind becomes trapped in a dangerous web of murder, deception and unpredictable consequences.",
+    "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/4/47/Andhadhun_poster.jpg/250px-Andhadhun_poster.jpg"
+  }
+]
